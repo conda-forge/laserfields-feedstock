@@ -1,5 +1,5 @@
 {% set name = "laserfields" %}
-{% set version = "0.5.0" %}
+{% set version = "0.6.0" %}
 
 package:
   name: {{ name|lower }}
@@ -7,7 +7,7 @@ package:
 
 source:
   url: https://pypi.org/packages/source/{{ name[0] }}/{{ name }}/laserfields-{{ version }}.tar.gz
-  sha256: 72e7b718d9a3f837de0a624df192f5ef3aac5b8fca56dedcfc871442b526bec7
+  sha256: 1148e4f3fc0d8e8e306a05a81dd62b75af8d23822564000855ad13a39cb95fc4
 
 build:
   noarch: python
